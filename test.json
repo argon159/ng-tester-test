@@ -1,0 +1,45 @@
+{
+  "version": "1.0",
+  "faction": "National Guard",
+
+  "tests": {
+    "RO_TEST_1": [
+      {
+        "id": 1,
+        "question": "Cu ce se ocupa factiunea National Guard?",
+        "answer": "NG se ocupa cu arestarea si prinderea suspectilor cu wanted.",
+        "notes": "Accept raspuns partial"
+      },
+      {
+        "id": 2,
+        "question": "Spune-mi tot wanted list-ul.",
+        "answer": "W1 furt vehicul, W2 attack civil, W3 drugs, W4 kill cop/civil, W5 kamikaze, W6 runner",
+        "notes": "+0.25 per wanted lipsa"
+      },
+      {
+        "id": 3,
+        "question": "Care sunt wanted-urile fara drept de predare?",
+        "answer": "Neconformare ordin, cop attack, kill cop, kamikaze, runner, robbery",
+        "notes": "+0.25 per omis"
+      }
+    ],
+
+    "RO_TEST_2": [
+      {
+        "id": 1,
+        "question": "Care sunt modalitatile prin care nu ai voie sa omori un suspect?",
+        "answer": "Elicea elicopterului, drive-by, spray",
+        "notes": "FW daca greseste"
+      }
+    ],
+
+    "ENG_TEST": [
+      {
+        "id": 1,
+        "question": "What does the National Guard faction do?",
+        "answer": "NG arrests and catches wanted suspects.",
+        "notes": "Partial accepted"
+      }
+    ]
+  }
+}
